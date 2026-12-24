@@ -1,0 +1,15 @@
+{
+	"name": "nua-e2e-fixture",
+	"type": "module",
+	"version": "0.1.0",
+	"private": true,
+	"scripts": {
+		"dev": "nua dev",
+		"build": "nua build",
+		"preview": "nua preview"
+	},
+	"dependencies": {
+		"@nuasite/cms": "0.70.4",
+		"@nuasite/nua": "0.70.4"
+	}
+}

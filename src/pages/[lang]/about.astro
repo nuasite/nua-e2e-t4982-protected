@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro'
+
+export function getStaticPaths() {
+	return [{ params: { lang: 'en' } }, { params: { lang: 'cs' } }]
+}
+
+const { lang } = Astro.params
+---
+
+<BaseLayout title="About">
+	<h1>About the quillfeather ({lang})</h1>
+</BaseLayout>

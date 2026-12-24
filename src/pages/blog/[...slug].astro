@@ -1,0 +1,25 @@
+---
+import { getCollection, render } from 'astro:content'
+import BaseLayout from '../../layouts/BaseLayout.astro'
+
+export async function getStaticPaths() {
+	const posts = await getCollection('blog', ({ data }) => !data.draft)
+	return posts.map(post => ({ params: { slug: post.id }, props: { post } }))
+}
+
+const { post } = Astro.props
+const { Content } = await render(post)
+---
+
+<BaseLayout title={post.data.title}>
+	<h1>{post.data.title}</h1>
+	{post.data.subtitle && <p>{post.data.subtitle}</p>}
+	<img src={post.data.cover} alt="" />
+	<Content />
+	{post.data.gallery.length > 0 && (
+		<div class="gallery">
+			{post.data.gallery.map(src => <img src={src} alt="" />)}
+		</div>
+	)}
+	{post.data.datasheet && <p><a href={post.data.datasheet}>Download the datasheet</a></p>}
+</BaseLayout>
