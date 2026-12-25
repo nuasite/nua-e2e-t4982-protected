@@ -7,7 +7,7 @@ const posts = (await getCollection('blog', ({ data }) => !data.draft))
 ---
 
 <BaseLayout title="nua e2e fixture">
-	<h1>Posts after</h1>
+	<h1>Posts T4915 before</h1>
 	<ul>
 		{posts.map(post => (
 			<li><a href={`/blog/${post.id}`}>{post.data.title}</a></li>
