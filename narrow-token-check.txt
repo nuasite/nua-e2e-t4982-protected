@@ -1,0 +1,1 @@
+Test file of an agent check, safe to delete.
