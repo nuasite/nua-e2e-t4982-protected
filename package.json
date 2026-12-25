@@ -9,7 +9,7 @@
 		"preview": "nua preview"
 	},
 	"dependencies": {
-		"@nuasite/cms": "0.70.4",
-		"@nuasite/nua": "0.70.4"
+		"@nuasite/cms": "0.72.6",
+		"@nuasite/nua": "0.72.6"
 	}
 }
